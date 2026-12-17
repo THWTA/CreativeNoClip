@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "creative_noclip",
+  "version": "${version}",
+  "name": "Creative NoClip Companion",
+  "description": "Client keybind for the CreativeNoClip Paper plugin. Server-authorized toggle only.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.creativenoclip.CreativeNoClipClient"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}

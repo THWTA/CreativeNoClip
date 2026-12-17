@@ -1,0 +1,13 @@
+name: CreativeNoClip
+version: 1.0.0
+main: com.example.creativenoclip.CreativeNoClipPlugin
+api-version: '1.21.11'
+author: OpenAI
+commands:
+  noclip:
+    description: Toggle server-authorized Creative NoClip (Spectator mode)
+    usage: /noclip [speed <0.1-1.0>]
+permissions:
+  creativenoclip.use:
+    description: Allows use of CreativeNoClip
+    default: op
