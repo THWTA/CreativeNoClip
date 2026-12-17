@@ -27,11 +27,11 @@ jobs:
           gradle-version: '8.14'
 
       - name: Build Fabric client mod
-        working-directory: CreativeNoClip/FabricClient
+        working-directory: FabricClient
         run: gradle build
 
       - name: Build Paper server plugin
-        working-directory: CreativeNoClip/PaperPlugin
+        working-directory: PaperPlugin
         run: gradle build
 
       - name: Upload both JARs
@@ -39,6 +39,6 @@ jobs:
         with:
           name: CreativeNoClip-JARs
           path: |
-            CreativeNoClip/FabricClient/build/libs/*.jar
-            CreativeNoClip/PaperPlugin/build/libs/*.jar
+            FabricClient/build/libs/*.jar
+            PaperPlugin/build/libs/*.jar
           if-no-files-found: error
